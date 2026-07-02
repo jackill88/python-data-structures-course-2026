@@ -4,15 +4,15 @@ A self-paced, test-driven course for mastering data structures and algorithmic c
 
 ## Learning Objectives
 
-By completing this course you will be able to:
+After finishing this course, you will be able to:
 
-- Analyze algorithms using best, average, and worst-case time and space complexity
-- Compute Big O for loops and nested loops by counting primitive operations
-- Apply summations and logarithm rules to simplify asymptotic growth rates
-- Solve array/list interview problems and evaluate time/space tradeoffs
-- Implement and manipulate singly and doubly linked lists in Python
-- Build stacks and queues and solve classic problems using these structures
-- Implement graphs, trees, tries, heaps, and hash tables and solve related challenges
+- Assess algorithm performance across best-, average-, and worst-case time and space complexity
+- Derive Big O notation for single and nested loops by tallying elementary operations
+- Use summation formulas and logarithmic identities to reduce asymptotic expressions
+- Tackle array and list interview questions while weighing time versus space trade-offs
+- Create and work with singly and doubly linked lists in Python
+- Construct stacks and queues and apply them to well-known interview problems
+- Build graphs, trees, tries, heaps, and hash tables and address problems built around them
 
 ## Course Structure
 
