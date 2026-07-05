@@ -86,6 +86,25 @@ streamlit run app/main.py
 
 Progress is stored in `data/progress.db` (created on first launch). Mark modules complete as you finish each section.
 
+### Android app (Flet, offline, theory only)
+
+An offline Android navigator mirrors the Streamlit UI but skips coding challenges — browse theory lessons and quizzes, track progress locally.
+
+```bash
+pip install -r requirements-flet.txt
+
+# Development (uses repo course content directly)
+flet run flet_app/main.py
+
+# Build APK (bundle markdown first, then compile)
+python flet_app/prepare_assets.py
+flet build apk
+```
+
+The APK is written to `build/apk/`. Progress on a device is stored in the app’s private storage (same SQLite schema as the desktop app).
+
+Requires [Android SDK](https://developer.android.com/studio) — run `flet doctor` if the build fails.
+
 ## Project Layout
 
 ```
@@ -110,6 +129,10 @@ Progress is stored in `data/progress.db` (created on first launch). Mark modules
 │   ├── main.py
 │   ├── course_loader.py
 │   └── database.py
+├── flet_app/                # Offline Android navigator (theory + quizzes)
+│   ├── main.py
+│   ├── config.py
+│   └── prepare_assets.py
 └── data/                    # progress.db (created by app)
 ```
 
