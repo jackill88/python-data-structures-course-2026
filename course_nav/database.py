@@ -9,8 +9,16 @@ from enum import Enum
 from pathlib import Path
 from typing import Optional
 
-DB_DIR = Path(__file__).resolve().parent.parent / "data"
+_DEFAULT_DB_DIR = Path(__file__).resolve().parent.parent / "data"
+DB_DIR = _DEFAULT_DB_DIR
 DB_PATH = DB_DIR / "progress.db"
+
+
+def configure_db_dir(path: Path) -> None:
+    """Override the SQLite directory (e.g. Flet app storage on Android)."""
+    global DB_DIR, DB_PATH
+    DB_DIR = path
+    DB_PATH = path / "progress.db"
 
 
 class ModuleStatus(str, Enum):
