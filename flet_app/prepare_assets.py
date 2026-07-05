@@ -8,6 +8,8 @@ from pathlib import Path
 
 FLET_APP_DIR = Path(__file__).resolve().parent
 REPO_ROOT = FLET_APP_DIR.parent
+COURSE_NAV_SRC = REPO_ROOT / "course_nav"
+COURSE_NAV_DEST = FLET_APP_DIR / "course_nav"
 ASSETS_COURSE = FLET_APP_DIR / "assets" / "course"
 MODULE_PATTERN = re.compile(r"^(\d{2})_.+$")
 
@@ -18,7 +20,15 @@ def _copy_markdown(src: Path, dst: Path) -> None:
         shutil.copy2(src, dst)
 
 
+def _sync_course_nav() -> None:
+    if COURSE_NAV_DEST.exists():
+        shutil.rmtree(COURSE_NAV_DEST)
+    shutil.copytree(COURSE_NAV_SRC, COURSE_NAV_DEST)
+
+
 def prepare_assets() -> None:
+    _sync_course_nav()
+
     if ASSETS_COURSE.exists():
         shutil.rmtree(ASSETS_COURSE)
     ASSETS_COURSE.mkdir(parents=True)
@@ -49,6 +59,7 @@ def prepare_assets() -> None:
                 _copy_markdown(path, dest_module / "quizzes" / path.name)
 
     print(f"Course assets prepared at {ASSETS_COURSE}")
+    print(f"Shared modules copied to {COURSE_NAV_DEST}")
 
 
 if __name__ == "__main__":

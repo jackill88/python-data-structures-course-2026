@@ -18,11 +18,8 @@ build_number = 1
 path = "flet_app"
 module = "main"
 
-[tool.flet.app.src]
-path = "."
-
 [tool.flet.android]
-min_sdk_version = 21
+min_sdk_version = 24
 
 [tool.flet.android.permission]
 "android.permission.INTERNET" = false

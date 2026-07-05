@@ -14,8 +14,8 @@ if str(REPO_ROOT) not in sys.path:
 if str(FLET_APP_DIR) not in sys.path:
     sys.path.insert(0, str(FLET_APP_DIR))
 
-from app.course_loader import discover_modules, read_markdown
-from app.database import (
+from course_nav.course_loader import discover_modules, read_markdown
+from course_nav.database import (
     ModuleStatus,
     completion_stats,
     configure_db_dir,
@@ -86,7 +86,7 @@ class CourseNavigator:
         self.page.appbar = ft.AppBar(
             leading=ft.IconButton(
                 icon=ft.Icons.MENU,
-                on_click=lambda _: self.page.open(self.page.drawer),
+                on_click=self._open_drawer,
             ),
             title=ft.Text("Course Navigator"),
             bgcolor=ft.Colors.SURFACE_CONTAINER_HIGHEST,
@@ -169,6 +169,15 @@ class CourseNavigator:
         self.progress_bar.value = ratio
         self.progress_text.value = f"{completed} of {total} modules completed"
 
+    async def _open_drawer(self, _=None) -> None:
+        await self.page.show_drawer()
+
+    def _drawer_action(self, action):
+        async def handler(_=None) -> None:
+            await self._drawer_navigate(action)
+
+        return handler
+
     def _build_drawer(self) -> ft.NavigationDrawer:
         progress_map = {m.module_id: get_progress(m.module_id) for m in self.modules}
         destinations: list[ft.Control] = [
@@ -186,7 +195,7 @@ class CourseNavigator:
             ft.ListTile(
                 leading=ft.Icon(ft.Icons.HOME),
                 title=ft.Text("Course Home"),
-                on_click=lambda _: self._drawer_navigate(self._go_home),
+                on_click=self._drawer_action(self._go_home),
             ),
             ft.Divider(height=1),
             ft.Container(
@@ -203,16 +212,14 @@ class CourseNavigator:
             destinations.append(
                 ft.ListTile(
                     title=ft.Text(f"{icon} {module.number:02d}. {module.title}"),
-                    on_click=lambda _, mid=module_id: self._drawer_navigate(
-                        lambda: self._open_module(mid)
-                    ),
+                    on_click=self._drawer_action(lambda mid=module_id: self._open_module(mid)),
                 )
             )
 
         return ft.NavigationDrawer(controls=destinations)
 
-    def _drawer_navigate(self, action) -> None:
-        self.page.close(self.page.drawer)
+    async def _drawer_navigate(self, action) -> None:
+        await self.page.close_drawer()
         action()
         self.page.drawer = self._build_drawer()
 

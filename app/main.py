@@ -11,8 +11,8 @@ APP_DIR = Path(__file__).resolve().parent
 if str(APP_DIR.parent) not in sys.path:
     sys.path.insert(0, str(APP_DIR.parent))
 
-from app.course_loader import COURSE_ROOT, discover_modules, read_markdown
-from app.database import (
+from course_nav.course_loader import COURSE_ROOT, discover_modules, read_markdown
+from course_nav.database import (
     ModuleStatus,
     completion_stats,
     get_progress,
