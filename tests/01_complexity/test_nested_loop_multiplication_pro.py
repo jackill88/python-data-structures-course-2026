@@ -9,4 +9,4 @@ sys.modules["nested_loop_multiplication_pro"] = mod
 spec.loader.exec_module(mod)
 
 def test_pro():
-    assert mod.time_complexity() == "O(log^2 n)"
+    assert mod.time_complexity() in ["O(log^2 n)", "O((log n)^2)"]

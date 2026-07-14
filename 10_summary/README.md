@@ -1,4 +1,4 @@
-# Module 10 — Summary
+﻿# Module 10 — Summary
 
 A capstone review of every data structure covered in this course — how they relate, when to choose each, and how to approach interview problems with confidence.
 
@@ -16,8 +16,8 @@ By the end of this module you should be able to:
 
 | # | Topic | File |
 |---|-------|------|
-| 1 | Overview of Linear & Non-Linear Data Structures | [theory/overview_linear_and_nonlinear_data_structures.md](theory/overview_linear_and_nonlinear_data_structures.md) |
-| 2 | Conclusion | [theory/conclusion.md](theory/conclusion.md) |
+| 1 | Overview of Linear & Non-Linear Data Structures | [theory/01_overview_linear_and_nonlinear_data_structures.md](theory/01_overview_linear_and_nonlinear_data_structures.md) |
+| 2 | Conclusion | [theory/02_conclusion.md](theory/02_conclusion.md) |
 
 ## Suggested Study Path
 

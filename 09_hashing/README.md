@@ -1,4 +1,4 @@
-# Module 09 — Hashing
+﻿# Module 09 — Hashing
 
 Master hash tables for O(1) average lookups — the workhorse behind two-sum, frequency counting, deduplication, and countless interview shortcuts.
 
@@ -17,15 +17,15 @@ By the end of this module you should be able to:
 
 | # | Topic | File |
 |---|-------|------|
-| 1 | What Is a Hash Table | [theory/what_is_a_hash_table.md](theory/what_is_a_hash_table.md) |
-| 2 | Hash Function | [theory/hash_function.md](theory/hash_function.md) |
-| 3 | Collisions | [theory/collisions.md](theory/collisions.md) |
-| 4 | Building a Hash Table from Scratch | [theory/building_hash_table_from_scratch.md](theory/building_hash_table_from_scratch.md) |
-| 5 | Add / Remove / Search Implementation | [theory/hash_table_operations.md](theory/hash_table_operations.md) |
-| 6 | Hash Table Overview | [theory/hash_table_overview.md](theory/hash_table_overview.md) |
-| 7 | Trees vs Hash Table | [theory/trees_vs_hash_table.md](theory/trees_vs_hash_table.md) |
-| 8 | Dictionary vs Set | [theory/dictionary_vs_set.md](theory/dictionary_vs_set.md) |
-| 9 | Quiz | [theory/hashing_quiz.md](theory/hashing_quiz.md) |
+| 1 | What Is a Hash Table | [theory/01_what_is_a_hash_table.md](theory/01_what_is_a_hash_table.md) |
+| 2 | Hash Function | [theory/02_hash_function.md](theory/02_hash_function.md) |
+| 3 | Collisions | [theory/03_collisions.md](theory/03_collisions.md) |
+| 4 | Building a Hash Table from Scratch | [theory/04_building_hash_table_from_scratch.md](theory/04_building_hash_table_from_scratch.md) |
+| 5 | Add / Remove / Search Implementation | [theory/05_hash_table_operations.md](theory/05_hash_table_operations.md) |
+| 6 | Hash Table Overview | [theory/06_hash_table_overview.md](theory/06_hash_table_overview.md) |
+| 7 | Trees vs Hash Table | [theory/07_trees_vs_hash_table.md](theory/07_trees_vs_hash_table.md) |
+| 8 | Dictionary vs Set | [theory/08_dictionary_vs_set.md](theory/08_dictionary_vs_set.md) |
+| 9 | Quiz | [theory/09_hashing_quiz.md](theory/09_hashing_quiz.md) |
 
 ## Coding Challenges
 

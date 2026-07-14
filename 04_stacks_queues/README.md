@@ -1,4 +1,4 @@
-# Module 04 — Stacks & Queues
+﻿# Module 04 — Stacks & Queues
 
 Master LIFO and FIFO structures — the backbone of bracket matching, undo systems, BFS, and countless interview patterns.
 
@@ -17,11 +17,11 @@ By the end of this module you should be able to:
 
 | # | Topic | File |
 |---|-------|------|
-| 1 | What Is a Stack | [theory/what_is_a_stack.md](theory/what_is_a_stack.md) |
-| 2 | Stack Implementation | [theory/stack_implementation.md](theory/stack_implementation.md) |
-| 3 | What Is a Queue | [theory/what_is_a_queue.md](theory/what_is_a_queue.md) |
-| 4 | Queue Implementation | [theory/queue_implementation.md](theory/queue_implementation.md) |
-| 5 | Quiz | [theory/stacks_queues_quiz.md](theory/stacks_queues_quiz.md) |
+| 1 | What Is a Stack | [theory/01_what_is_a_stack.md](theory/01_what_is_a_stack.md) |
+| 2 | Stack Implementation | [theory/02_stack_implementation.md](theory/02_stack_implementation.md) |
+| 3 | What Is a Queue | [theory/03_what_is_a_queue.md](theory/03_what_is_a_queue.md) |
+| 4 | Queue Implementation | [theory/04_queue_implementation.md](theory/04_queue_implementation.md) |
+| 5 | Quiz | [theory/05_stacks_queues_quiz.md](theory/05_stacks_queues_quiz.md) |
 
 ## Coding Challenges
 

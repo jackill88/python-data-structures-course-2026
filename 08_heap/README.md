@@ -1,4 +1,4 @@
-# Module 08 — Heap
+﻿# Module 08 — Heap
 
 Learn priority queues and heap-ordered arrays — essential for top-K problems, scheduling, merge patterns, and efficient median tracking.
 
@@ -17,10 +17,10 @@ By the end of this module you should be able to:
 
 | # | Topic | File |
 |---|-------|------|
-| 1 | What Is a Heap | [theory/what_is_a_heap.md](theory/what_is_a_heap.md) |
-| 2 | Max Heap — Introduction & Implementation | [theory/max_heap.md](theory/max_heap.md) |
-| 3 | Min Heap — Introduction & Implementation | [theory/min_heap.md](theory/min_heap.md) |
-| 4 | Quiz | [theory/heap_quiz.md](theory/heap_quiz.md) |
+| 1 | What Is a Heap | [theory/01_what_is_a_heap.md](theory/01_what_is_a_heap.md) |
+| 2 | Max Heap — Introduction & Implementation | [theory/02_max_heap.md](theory/02_max_heap.md) |
+| 3 | Min Heap — Introduction & Implementation | [theory/03_min_heap.md](theory/03_min_heap.md) |
+| 4 | Quiz | [theory/04_heap_quiz.md](theory/04_heap_quiz.md) |
 
 ## Coding Challenges
 

@@ -1,4 +1,4 @@
-# Module 01: Complexity
+﻿# Module 01: Complexity
 
 Learn how to compare algorithms and express their efficiency using asymptotic notation — the language of technical interviews.
 
@@ -17,13 +17,13 @@ By the end of this module you will be able to:
 
 | # | Topic | Theory |
 |---|-------|--------|
-| 1 | Comparing Algorithms | [theory/comparing_algorithms.md](theory/comparing_algorithms.md) |
-| 2 | Time Complexity of a For Loop | [theory/time_complexity_single_loop.md](theory/time_complexity_single_loop.md) |
-| 3 | Time Complexity of Nested For Loops | [theory/time_complexity_nested_loop.md](theory/time_complexity_nested_loop.md) |
-| 4 | Asymptotic Analysis and Big O | [theory/asymptotic_analysis_big_o.md](theory/asymptotic_analysis_big_o.md) |
-| 5 | Other Asymptotic Notations | [theory/other_asymptotic_notations.md](theory/other_asymptotic_notations.md) |
-| 6 | Useful Formulas | [theory/useful_formulas.md](theory/useful_formulas.md) |
-| 7 | Common Complexity Scenarios | [theory/common_complexity_scenarios.md](theory/common_complexity_scenarios.md) |
+| 1 | Comparing Algorithms | [theory/01_comparing_algorithms.md](theory/01_comparing_algorithms.md) |
+| 2 | Time Complexity of a For Loop | [theory/02_time_complexity_single_loop.md](theory/02_time_complexity_single_loop.md) |
+| 3 | Time Complexity of Nested For Loops | [theory/03_time_complexity_nested_loop.md](theory/03_time_complexity_nested_loop.md) |
+| 4 | Asymptotic Analysis and Big O | [theory/04_asymptotic_analysis_big_o.md](theory/04_asymptotic_analysis_big_o.md) |
+| 5 | Other Asymptotic Notations | [theory/05_other_asymptotic_notations.md](theory/05_other_asymptotic_notations.md) |
+| 6 | Useful Formulas | [theory/06_useful_formulas.md](theory/06_useful_formulas.md) |
+| 7 | Common Complexity Scenarios | [theory/07_common_complexity_scenarios.md](theory/07_common_complexity_scenarios.md) |
 
 ## Quiz
 
