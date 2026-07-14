@@ -1,4 +1,4 @@
-# Module 06 — Trees
+﻿# Module 06 — Trees
 
 From binary tree traversals to BST operations and self-balancing structures — the core of hierarchical interview problems.
 
@@ -17,24 +17,24 @@ By the end of this module you should be able to:
 
 | # | Topic | File |
 |---|-------|------|
-| 1 | Trees and Basic Properties | [theory/trees_and_basic_properties.md](theory/trees_and_basic_properties.md) |
-| 2 | What Makes a Tree Balanced | [theory/what_makes_a_tree_balanced.md](theory/what_makes_a_tree_balanced.md) |
-| 3 | Binary Tree | [theory/binary_tree.md](theory/binary_tree.md) |
-| 4 | Complete Binary Trees | [theory/complete_binary_trees.md](theory/complete_binary_trees.md) |
-| 5 | Skewed Binary Trees | [theory/skewed_binary_trees.md](theory/skewed_binary_trees.md) |
-| 6 | Binary Search Tree (BST) | [theory/bst.md](theory/bst.md) |
-| 7 | Implementing BST in Python | [theory/implementing_bst_in_python.md](theory/implementing_bst_in_python.md) |
-| 8 | BST Insertion | [theory/bst_insertion.md](theory/bst_insertion.md) |
-| 9 | BST Insertion Implementation | [theory/bst_insertion_implementation.md](theory/bst_insertion_implementation.md) |
-| 10 | Searching in BST | [theory/searching_in_bst.md](theory/searching_in_bst.md) |
-| 11 | BST Deletion | [theory/bst_deletion.md](theory/bst_deletion.md) |
-| 12 | Pre/Post/In-Order Traversal | [theory/pre_post_in_order_traversal.md](theory/pre_post_in_order_traversal.md) |
-| 13 | AVL Tree — Insertion & Deletion | [theory/avl_tree_insertion_deletion.md](theory/avl_tree_insertion_deletion.md) |
-| 14 | Red-Black Tree — Insertion & Deletion | [theory/red_black_tree_insertion_deletion.md](theory/red_black_tree_insertion_deletion.md) |
-| 15 | 2-3 Tree — Insertion & Deletion Cases | [theory/2_3_tree_insertion_deletion_cases.md](theory/2_3_tree_insertion_deletion_cases.md) |
-| 16 | 2-3-4 Trees | [theory/2_3_4_trees.md](theory/2_3_4_trees.md) |
-| 17 | Overview of Trees | [theory/overview_of_trees.md](theory/overview_of_trees.md) |
-| 18 | Quiz | [theory/trees_quiz.md](theory/trees_quiz.md) |
+| 1 | Trees and Basic Properties | [theory/01_trees_and_basic_properties.md](theory/01_trees_and_basic_properties.md) |
+| 2 | What Makes a Tree Balanced | [theory/02_what_makes_a_tree_balanced.md](theory/02_what_makes_a_tree_balanced.md) |
+| 3 | Binary Tree | [theory/03_binary_tree.md](theory/03_binary_tree.md) |
+| 4 | Complete Binary Trees | [theory/04_complete_binary_trees.md](theory/04_complete_binary_trees.md) |
+| 5 | Skewed Binary Trees | [theory/05_skewed_binary_trees.md](theory/05_skewed_binary_trees.md) |
+| 6 | Binary Search Tree (BST) | [theory/06_bst.md](theory/06_bst.md) |
+| 7 | Implementing BST in Python | [theory/07_implementing_bst_in_python.md](theory/07_implementing_bst_in_python.md) |
+| 8 | BST Insertion | [theory/08_bst_insertion.md](theory/08_bst_insertion.md) |
+| 9 | BST Insertion Implementation | [theory/09_bst_insertion_implementation.md](theory/09_bst_insertion_implementation.md) |
+| 10 | Searching in BST | [theory/10_searching_in_bst.md](theory/10_searching_in_bst.md) |
+| 11 | BST Deletion | [theory/11_bst_deletion.md](theory/11_bst_deletion.md) |
+| 12 | Pre/Post/In-Order Traversal | [theory/12_pre_post_in_order_traversal.md](theory/12_pre_post_in_order_traversal.md) |
+| 13 | AVL Tree — Insertion & Deletion | [theory/13_avl_tree_insertion_deletion.md](theory/13_avl_tree_insertion_deletion.md) |
+| 14 | Red-Black Tree — Insertion & Deletion | [theory/14_red_black_tree_insertion_deletion.md](theory/14_red_black_tree_insertion_deletion.md) |
+| 15 | 2-3 Tree — Insertion & Deletion Cases | [theory/15_2_3_tree_insertion_deletion_cases.md](theory/15_2_3_tree_insertion_deletion_cases.md) |
+| 16 | 2-3-4 Trees | [theory/16_2_3_4_trees.md](theory/16_2_3_4_trees.md) |
+| 17 | Overview of Trees | [theory/17_overview_of_trees.md](theory/17_overview_of_trees.md) |
+| 18 | Quiz | [theory/18_trees_quiz.md](theory/18_trees_quiz.md) |
 
 ## Coding Challenges
 

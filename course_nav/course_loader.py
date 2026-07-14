@@ -40,7 +40,8 @@ def _title_from_markdown(path: Path, fallback: str) -> str:
 
 
 def _title_from_filename(path: Path) -> str:
-    return path.stem.replace("_", " ").title()
+    stem = re.sub(r"^\d{2}_", "", path.stem)
+    return stem.replace("_", " ").title()
 
 
 def _discover_quizzes(module_dir: Path) -> list[ContentItem]:

@@ -2,6 +2,8 @@ import importlib.util
 import sys
 from pathlib import Path
 
+import pytest
+
 CHALLENGE_PATH = (
     Path(__file__).resolve().parents[2]
     / "02_lists"
@@ -15,10 +17,36 @@ spec.loader.exec_module(mod)
 
 rearrange_positive_negative = mod.rearrange_positive_negative
 
-def test_rearrange_pn():
-    result = rearrange_positive_negative([3, -1, 2, -4, 5])
-    negatives = [x for x in result if x < 0]
-    positives = [x for x in result if x >= 0]
-    assert result.index(negatives[0]) < result.index(positives[0])
-    assert sorted(negatives) == sorted([x for x in [3, -1, 2, -4, 5] if x < 0])
-    assert sorted(positives) == sorted([x for x in [3, -1, 2, -4, 5] if x >= 0])
+
+def assert_partitioned(input_lst, result):
+    """Negatives first, then zeros and positives; same multiset of values."""
+    assert sorted(result) == sorted(input_lst)
+
+    negative_indices = [i for i, x in enumerate(result) if x < 0]
+    non_negative_indices = [i for i, x in enumerate(result) if x >= 0]
+
+    if negative_indices and non_negative_indices:
+        assert max(negative_indices) < min(non_negative_indices)
+
+
+@pytest.mark.parametrize(
+    "input_lst",
+    [
+        [3, -1, 2, -4, 5],
+        [-3, -1, 2, 4],
+        [-5, -1, -3],
+        [1, 2, 3],
+        [0, 1, 2],
+        [0, 0, 0],
+        [0, -1, 2, -2, 0],
+        [-1],
+        [5],
+        [0],
+        [],
+        [1, -1, 1, -1],
+        [-2, 0, -3, 0, 4],
+    ],
+)
+def test_rearrange_positive_negative(input_lst):
+    result = rearrange_positive_negative(input_lst)
+    assert_partitioned(input_lst, result)

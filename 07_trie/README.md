@@ -1,4 +1,4 @@
-# Module 07 — Trie
+﻿# Module 07 — Trie
 
 Master prefix trees for fast string lookup, autocomplete, dictionary problems, and lexicographic ordering — a staple of medium-to-hard interview questions.
 
@@ -17,12 +17,12 @@ By the end of this module you should be able to:
 
 | # | Topic | File |
 |---|-------|------|
-| 1 | What Is a Trie | [theory/what_is_a_trie.md](theory/what_is_a_trie.md) |
-| 2 | Structure of a Trie | [theory/structure_of_a_trie.md](theory/structure_of_a_trie.md) |
-| 3 | Trie Insertion | [theory/trie_insertion.md](theory/trie_insertion.md) |
-| 4 | Trie Search | [theory/trie_search.md](theory/trie_search.md) |
-| 5 | Trie Deletion | [theory/trie_deletion.md](theory/trie_deletion.md) |
-| 6 | Quiz | [theory/trie_quiz.md](theory/trie_quiz.md) |
+| 1 | What Is a Trie | [theory/01_what_is_a_trie.md](theory/01_what_is_a_trie.md) |
+| 2 | Structure of a Trie | [theory/02_structure_of_a_trie.md](theory/02_structure_of_a_trie.md) |
+| 3 | Trie Insertion | [theory/03_trie_insertion.md](theory/03_trie_insertion.md) |
+| 4 | Trie Search | [theory/04_trie_search.md](theory/04_trie_search.md) |
+| 5 | Trie Deletion | [theory/05_trie_deletion.md](theory/05_trie_deletion.md) |
+| 6 | Quiz | [theory/06_trie_quiz.md](theory/06_trie_quiz.md) |
 
 ## Coding Challenges
 

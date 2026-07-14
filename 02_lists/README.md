@@ -1,4 +1,4 @@
-# Module 02: Lists
+﻿# Module 02: Lists
 
 Master Python lists and the array concepts behind them — the foundation for most interview problems involving sequences.
 
@@ -16,9 +16,9 @@ By the end of this module you will be able to:
 
 | # | Topic | Theory |
 |---|-------|--------|
-| 1 | Lists | [theory/lists.md](theory/lists.md) |
-| 2 | Arrays | [theory/arrays.md](theory/arrays.md) |
-| 3 | Lists vs Arrays in Python | [theory/lists_vs_arrays_in_python.md](theory/lists_vs_arrays_in_python.md) |
+| 1 | Lists | [theory/01_lists.md](theory/01_lists.md) |
+| 2 | Arrays | [theory/02_arrays.md](theory/02_arrays.md) |
+| 3 | Lists vs Arrays in Python | [theory/03_lists_vs_arrays_in_python.md](theory/03_lists_vs_arrays_in_python.md) |
 
 ## Quiz
 

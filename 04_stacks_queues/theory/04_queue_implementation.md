@@ -67,6 +67,11 @@ class CircularQueue:
         self._size -= 1
         return value
 
+    def front(self) -> int:
+        if self.is_empty():
+            raise IndexError("front from empty queue")
+        return self._data[self._front]
+
     def is_empty(self) -> bool:
         return self._size == 0
 

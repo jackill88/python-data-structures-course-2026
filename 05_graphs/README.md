@@ -1,4 +1,4 @@
-# Module 05 — Graphs
+﻿# Module 05 — Graphs
 
 Learn how to model relationships, traverse networks, detect structure, and solve classic connectivity and path problems.
 
@@ -17,14 +17,14 @@ By the end of this module you should be able to:
 
 | # | Topic | File |
 |---|-------|------|
-| 1 | What Is a Graph | [theory/what_is_a_graph.md](theory/what_is_a_graph.md) |
-| 2 | Types of Graphs | [theory/types_of_graphs.md](theory/types_of_graphs.md) |
-| 3 | Representation of Graphs | [theory/representation_of_graphs.md](theory/representation_of_graphs.md) |
-| 4 | Graph Implementation | [theory/graph_implementation.md](theory/graph_implementation.md) |
-| 5 | Complexities of Graph Operations | [theory/complexities_of_graph_operations.md](theory/complexities_of_graph_operations.md) |
-| 6 | What Is a Bipartite Graph | [theory/what_is_a_bipartite_graph.md](theory/what_is_a_bipartite_graph.md) |
-| 7 | Graph Traversal Algorithms | [theory/graph_traversal_algorithms.md](theory/graph_traversal_algorithms.md) |
-| 8 | Quiz | [theory/graphs_quiz.md](theory/graphs_quiz.md) |
+| 1 | What Is a Graph | [theory/01_what_is_a_graph.md](theory/01_what_is_a_graph.md) |
+| 2 | Types of Graphs | [theory/02_types_of_graphs.md](theory/02_types_of_graphs.md) |
+| 3 | Representation of Graphs | [theory/03_representation_of_graphs.md](theory/03_representation_of_graphs.md) |
+| 4 | Graph Implementation | [theory/04_graph_implementation.md](theory/04_graph_implementation.md) |
+| 5 | Complexities of Graph Operations | [theory/05_complexities_of_graph_operations.md](theory/05_complexities_of_graph_operations.md) |
+| 6 | What Is a Bipartite Graph | [theory/06_what_is_a_bipartite_graph.md](theory/06_what_is_a_bipartite_graph.md) |
+| 7 | Graph Traversal Algorithms | [theory/07_graph_traversal_algorithms.md](theory/07_graph_traversal_algorithms.md) |
+| 8 | Quiz | [theory/08_graphs_quiz.md](theory/08_graphs_quiz.md) |
 
 ## Coding Challenges
 
