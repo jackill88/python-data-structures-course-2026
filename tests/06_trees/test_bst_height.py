@@ -20,5 +20,5 @@ height = mod.height
 
 def test_height():
     root = TreeNode.from_level_order([4, 2, 6, 1, 3])
-    assert height(root) == 2
-    assert height(None) == -1
+    assert height(root) == 2 # edges!
+    assert height(None) == -1 # edges!

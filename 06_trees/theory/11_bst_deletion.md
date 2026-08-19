@@ -78,7 +78,7 @@ Result:
      / \    \
     1   6    14
        / \   /
-      7      13
+          7 13
 ```
 
 ## Using Predecessor Instead
@@ -92,9 +92,81 @@ def max_node(node: TreeNode) -> TreeNode:
     return node
 ```
 
-## Iterative Delete (Sketch)
+## Iterative Delete (more complex)
 
 Track `parent` pointer while searching; handle three cases at target. Recursive version is cleaner for interviews.
+
+```python
+from typing import Optional
+
+
+class TreeNode:
+    def __init__(self, val: int):
+        self.val = val
+        self.left: Optional["TreeNode"] = None
+        self.right: Optional["TreeNode"] = None
+
+
+def delete_node(root: Optional[TreeNode], key: int) -> Optional[TreeNode]:
+    parent = None
+    current = root
+
+    # Find node to delete and its parent
+    while current and current.val != key:
+        parent = current
+        if key < current.val:
+            current = current.left
+        else:
+            current = current.right
+
+    if current is None:
+        return root  # key not found
+
+    # Helper: replace parent's child pointer
+    def replace_child(
+        parent: Optional[TreeNode],
+        old_child: TreeNode,
+        new_child: Optional[TreeNode]
+    ) -> Optional[TreeNode]:
+        nonlocal root
+
+        if parent is None:
+            root = new_child          # deleting the root
+        elif parent.left is old_child:
+            parent.left = new_child
+        else:
+            parent.right = new_child
+
+        return root
+
+    # Case 1: no left child
+    if current.left is None:
+        return replace_child(parent, current, current.right)
+
+    # Case 2: no right child
+    if current.right is None:
+        return replace_child(parent, current, current.left)
+
+    # Case 3: two children
+    successor_parent = current
+    successor = current.right
+
+    while successor.left:
+        successor_parent = successor
+        successor = successor.left
+
+    # Copy successor value
+    current.val = successor.val
+
+    # Remove successor node
+    if successor_parent.left is successor:
+        successor_parent.left = successor.right
+    else:
+        # successor was current.right
+        successor_parent.right = successor.right
+
+    return root
+```
 
 ## Delete Minimum / Maximum
 

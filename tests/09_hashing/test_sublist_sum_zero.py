@@ -18,3 +18,7 @@ sublist_sum_zero = mod.sublist_sum_zero
 
 def test_sublist_zero():
     assert sublist_sum_zero([4, 2, -3, 1, 6]) == (1, 3)
+    assert sublist_sum_zero([1, 2, 3, 4, 5]) is None
+    assert sublist_sum_zero([-1, 1, -1, 1, -1]) == (0, 1)
+    assert sublist_sum_zero([2, 3, 5, -10]) == (0, 3)
+

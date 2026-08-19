@@ -40,6 +40,16 @@ def rotate_right(y: TreeNode) -> TreeNode:
 
 ### Right-Right (Left rotation)
 
+```
+  z                     y
+ / \                   / \
+T1  y       →         z   x
+   / \               / \ / \
+  T2  x             T1 T2 T3 T4
+     / \
+    T3 T4
+```
+
 ```python
 def rotate_left(x: TreeNode) -> TreeNode:
     y = x.right
@@ -53,11 +63,37 @@ def rotate_left(x: TreeNode) -> TreeNode:
 ### Left-Right / Right-Left
 
 Double rotation: rotate child first, then parent.
-
 ```
 LR: rotate_left(left child), then rotate_right(node)
 RL: rotate_right(right child), then rotate_left(node)
 ```
+
+Example: a node is left-heavy, but its left child is right-heavy.
+```
+        z
+       / \
+      y   T4
+     / \
+   T1   x
+       / \
+      T2 T3
+```
+
+Step 1: rotate_left(y)
+Step 2: rotate_right(z)
+
+
+#### A good mnemonic:
+```
+LL → rotate right
+RR → rotate left
+LR → rotate left, then right
+RL → rotate right, then left
+```
+
+The first rotation is always applied to the child to straighten the zig-zag; the second rotation is applied to the parent to balance the tree.
+
+
 
 ## Height Helper
 

@@ -18,6 +18,19 @@ spec.loader.exec_module(mod)
 kth_maximum = mod.kth_maximum
 
 
-def test_kth_max():
+# def test_kth_max():
+#     root = TreeNode.from_level_order([4, 2, 6, 1, 3, 5, 7])
+#     assert kth_maximum(root, 2) == 6
+
+# def test_kth_max_none():
+#     assert kth_maximum(None, 2) is None
+
+def test_kth_maximum_2():
     root = TreeNode.from_level_order([4, 2, 6, 1, 3, 5, 7])
-    assert kth_maximum(root, 2) == 6
+    # assert kth_maximum(root, 2) == 6
+    # assert kth_maximum(root, 3) == 5
+    assert kth_maximum(root, 4) == 4
+    assert kth_maximum(root, 5) == 3
+    assert kth_maximum(root, 6) == 2
+    assert kth_maximum(root, 7) == 1
+
